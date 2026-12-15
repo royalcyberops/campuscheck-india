@@ -102,7 +102,7 @@ Each remaining family gets one evidence line. Supply optional claims with `--web
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) and look for [good first issues](https://github.com/royalcyberops/fake-institution-detector/labels/good%20first%20issue).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and look for [good first issues](https://github.com/royalcyberops/campuscheck-india/labels/good%20first%20issue).
 
 ## Disclaimer
 
