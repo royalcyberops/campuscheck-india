@@ -72,3 +72,32 @@ def test_iipm_notice_is_scoped_to_delhi():
         result = report(name)
         assert result["checks"][2]["status"]=="pass"
         assert "Qutub" not in result["reason"]
+
+
+def test_naac_grade_check_covers_current_expired_ambiguous_and_missing():
+    current = report("University of Delhi")["checks"][3]
+    assert current["title"] == "NAAC grade"
+    assert current["status"] == "pass"
+    assert "U-0120" in current["evidence"]
+    assert "A++" in current["evidence"]
+    assert "Cycle 2" in current["evidence"]
+    assert "2025-08-08 to 2030-08-07" in current["evidence"]
+    assert current["source"] == "NAAC portal"
+    assert "naac.gov.in" in current["url"]
+
+    expired = report("Mangalore University")["checks"][3]
+    assert expired["title"] == "NAAC grade"
+    assert expired["status"] == "unknown"
+    assert "U-0233" in expired["evidence"]
+    assert "Cycle 3" in expired["evidence"]
+    assert "2021-02-15 to 2026-02-14" in expired["evidence"]
+    assert "Expired" in expired["evidence"]
+
+    ambiguous = report("St Philomena's College")["checks"][3]
+    assert ambiguous["title"] == "NAAC grade"
+    assert ambiguous["status"] == "unknown"
+    assert "Ambiguous" in ambiguous["evidence"]
+
+    missing = report("Zzxqwerty Academy")["checks"][3]
+    assert missing["title"] == "NAAC grade"
+    assert missing["status"] == "unknown"
