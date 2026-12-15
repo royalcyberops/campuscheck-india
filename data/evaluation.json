@@ -1,0 +1,3138 @@
+{
+  "train": 1072,
+  "test": 268,
+  "fake_test": 6,
+  "families": {
+    "ugc": {
+      "measured": 268,
+      "fail": 6,
+      "metrics": {
+        "0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 262.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 268.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 268.0
+        }
+      }
+    },
+    "aicte": {
+      "measured": 0,
+      "fail": 0
+    },
+    "aishe": {
+      "measured": 144,
+      "fail": 0,
+      "metrics": {
+        "0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 144.0
+        },
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 144.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 144.0
+        }
+      }
+    },
+    "naac": {
+      "measured": 0,
+      "fail": 0
+    },
+    "nba": {
+      "measured": 0,
+      "fail": 0
+    },
+    "nirf": {
+      "measured": 3,
+      "fail": 0,
+      "metrics": {
+        "0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 3.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        }
+      }
+    },
+    "affiliation": {
+      "measured": 0,
+      "fail": 0
+    },
+    "domain": {
+      "measured": 0,
+      "fail": 0
+    },
+    "physical": {
+      "measured": 0,
+      "fail": 0
+    },
+    "documents": {
+      "measured": 0,
+      "fail": 0
+    },
+    "redflags": {
+      "measured": 0,
+      "fail": 0
+    }
+  },
+  "models": {
+    "Majority baseline": {
+      "parameters": {},
+      "matrix": [
+        [
+          262,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "metrics": {
+        "0": {
+          "precision": 0.9776119402985075,
+          "recall": 1.0,
+          "f1-score": 0.9886792452830189,
+          "support": 262.0
+        },
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 6.0
+        },
+        "accuracy": 0.9776119402985075,
+        "macro avg": {
+          "precision": 0.48880597014925375,
+          "recall": 0.5,
+          "f1-score": 0.49433962264150944,
+          "support": 268.0
+        },
+        "weighted avg": {
+          "precision": 0.9557251058142125,
+          "recall": 0.9776119402985075,
+          "f1-score": 0.966544635313996,
+          "support": 268.0
+        }
+      },
+      "fake_precision_defined": false
+    },
+    "Logistic regression": {
+      "parameters": {
+        "C": 0.1
+      },
+      "matrix": [
+        [
+          144,
+          118
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "metrics": {
+        "0": {
+          "precision": 1.0,
+          "recall": 0.549618320610687,
+          "f1-score": 0.7093596059113301,
+          "support": 262.0
+        },
+        "1": {
+          "precision": 0.04838709677419355,
+          "recall": 1.0,
+          "f1-score": 0.09230769230769231,
+          "support": 6.0
+        },
+        "accuracy": 0.5597014925373134,
+        "macro avg": {
+          "precision": 0.5241935483870968,
+          "recall": 0.7748091603053435,
+          "f1-score": 0.4008336491095112,
+          "support": 268.0
+        },
+        "weighted avg": {
+          "precision": 0.9786952335098701,
+          "recall": 0.5597014925373134,
+          "f1-score": 0.6955450108306517,
+          "support": 268.0
+        }
+      },
+      "fake_precision_defined": true
+    },
+    "Random forest": {
+      "parameters": {
+        "max_depth": 2
+      },
+      "matrix": [
+        [
+          144,
+          118
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "metrics": {
+        "0": {
+          "precision": 1.0,
+          "recall": 0.549618320610687,
+          "f1-score": 0.7093596059113301,
+          "support": 262.0
+        },
+        "1": {
+          "precision": 0.04838709677419355,
+          "recall": 1.0,
+          "f1-score": 0.09230769230769231,
+          "support": 6.0
+        },
+        "accuracy": 0.5597014925373134,
+        "macro avg": {
+          "precision": 0.5241935483870968,
+          "recall": 0.7748091603053435,
+          "f1-score": 0.4008336491095112,
+          "support": 268.0
+        },
+        "weighted avg": {
+          "precision": 0.9786952335098701,
+          "recall": 0.5597014925373134,
+          "f1-score": 0.6955450108306517,
+          "support": 268.0
+        }
+      },
+      "fake_precision_defined": true
+    },
+    "Support vector machine": {
+      "parameters": {
+        "C": 0.1
+      },
+      "matrix": [
+        [
+          144,
+          118
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "metrics": {
+        "0": {
+          "precision": 1.0,
+          "recall": 0.549618320610687,
+          "f1-score": 0.7093596059113301,
+          "support": 262.0
+        },
+        "1": {
+          "precision": 0.04838709677419355,
+          "recall": 1.0,
+          "f1-score": 0.09230769230769231,
+          "support": 6.0
+        },
+        "accuracy": 0.5597014925373134,
+        "macro avg": {
+          "precision": 0.5241935483870968,
+          "recall": 0.7748091603053435,
+          "f1-score": 0.4008336491095112,
+          "support": 268.0
+        },
+        "weighted avg": {
+          "precision": 0.9786952335098701,
+          "recall": 0.5597014925373134,
+          "f1-score": 0.6955450108306517,
+          "support": 268.0
+        }
+      },
+      "fake_precision_defined": true
+    }
+  },
+  "audit": [
+    {
+      "model": "Logistic regression",
+      "name": "Acharaya N.G.Ranga Agricultural University",
+      "state": "Andhra Pradesh",
+      "row": 10,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Alard University",
+      "state": "Maharashtra",
+      "row": 30,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Amaltas University",
+      "state": "Madhya Pradesh",
+      "row": 35,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Amity University",
+      "state": "Karnataka",
+      "row": 36,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Amity University",
+      "state": "Bihar",
+      "row": 38,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Amity University",
+      "state": "Maharashtra",
+      "row": 39,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Amity University",
+      "state": "Rajasthan",
+      "row": 43,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "AMITY University",
+      "state": "Haryana",
+      "row": 45,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Andhra Kesari University",
+      "state": "Andhra Pradesh",
+      "row": 51,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Auniati University",
+      "state": "Assam",
+      "row": 91,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Babasaheb Bhimrao Ambedkar University",
+      "state": "Uttar Pradesh",
+      "row": 107,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Babu Banarasi Das University",
+      "state": "Uttar Pradesh",
+      "row": 108,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Babu Dinesh Singh University",
+      "state": "Jharkhand",
+      "row": 109,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Bharti Vishwavidyalay",
+      "state": "Chhattisgarh",
+      "row": 137,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Bhatkhande Sanskriti Vishwavidyalaya",
+      "state": "Uttar Pradesh",
+      "row": 139,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Bihar Sports University",
+      "state": "Bihar",
+      "row": 148,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Birla Institute of Technology & Science",
+      "state": "Rajasthan",
+      "row": 157,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Bongaigaon University",
+      "state": "Assam",
+      "row": 165,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Chaitanya",
+      "state": "Telangana",
+      "row": 203,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Chaudhary Sarwan Kumar Himachal Pradesh Krishi Vishvavidyalaya",
+      "state": "Himachal Pradesh",
+      "row": 215,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Chhattisgarh Kamdhenu Vishwavidyalaya",
+      "state": "Chhattisgarh",
+      "row": 220,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Deen Bandhu Chhotu Ram University of Sciences & Technology",
+      "state": "Haryana",
+      "row": 257,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Delhi Sports University",
+      "state": "Delhi",
+      "row": 262,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Dr Y. S. R. Architecture & Fine Arts University",
+      "state": "Andhra Pradesh",
+      "row": 287,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Dr. Homi Bhabha State University",
+      "state": "Maharashtra",
+      "row": 305,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Dr. P. A. Inamdar University",
+      "state": "Maharashtra",
+      "row": 309,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Dr. RVR NRI Institute of Technology",
+      "state": "Andhra Pradesh",
+      "row": 317,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Gati Shakti Vishwavidyalaya",
+      "state": "Gujarat",
+      "row": 359,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Girijananda Chowdhury University",
+      "state": "Assam",
+      "row": 365,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Guru Gobind Singh Indraprastha Vishwavidyalaya",
+      "state": "Delhi",
+      "row": 390,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Guru Jambeshwar University of Science and Technology",
+      "state": "Haryana",
+      "row": 391,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Guru Jambheshwar University",
+      "state": "Uttar Pradesh",
+      "row": 392,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Gyanmanjari Innovative University",
+      "state": "Gujarat",
+      "row": 401,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Hemchand Yadav Vishwavidyalaya(Earlier known as Durg Vishwavidyalaya)",
+      "state": "Chhattisgarh",
+      "row": 411,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Hemvati Nandan Bahuguna Garhwal University",
+      "state": "Uttarakhand",
+      "row": 413,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Himachal Pradesh National Law University",
+      "state": "Himachal Pradesh",
+      "row": 416,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "HRIT University",
+      "state": "Uttar Pradesh",
+      "row": 424,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "I.E.C. (India Education Centre) University",
+      "state": "Himachal Pradesh",
+      "row": 426,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Indain Institute of Foreigen Trade",
+      "state": "Delhi",
+      "row": 441,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "India International University of Legal Education and Research",
+      "state": "Goa",
+      "row": 442,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Indian Association for the Cultivation of Science (IACS)",
+      "state": "West Bengal",
+      "row": 444,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Indian Institute of Mass Communication (IIMC)",
+      "state": "Delhi",
+      "row": 448,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Indira Gandhi Technological and Medical Science University",
+      "state": "Arunachal Pradesh",
+      "row": 460,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Indira University",
+      "state": "Maharashtra",
+      "row": 463,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Institute of Infrastructure Technology Research and Management",
+      "state": "Gujarat",
+      "row": 471,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Jai Minesh Adivasi University",
+      "state": "Rajasthan",
+      "row": 502,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Jawaharlal Nehru Architecture and Fine Arts University",
+      "state": "Telangana",
+      "row": 515,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Jayoti Vidyapeet Women's University",
+      "state": "Rajasthan",
+      "row": 522,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "JSPM University",
+      "state": "Maharashtra",
+      "row": 538,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Junagarh Agricultural University",
+      "state": "Gujarat",
+      "row": 542,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "K. D. University, Mathura, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "row": 544,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Kerala University of Health Sciences",
+      "state": "Kerala",
+      "row": 589,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "King Georges Medical University",
+      "state": "Uttar Pradesh",
+      "row": 597,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Koppal University",
+      "state": "Karnataka",
+      "row": 605,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Krishna Vishwa Vidyapeeth",
+      "state": "Maharashtra",
+      "row": 613,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Lamrin Tech Skills University",
+      "state": "Punjab",
+      "row": 626,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Maa Manikeshwari University (Formerly Kalahandi University)",
+      "state": "Odisha",
+      "row": 640,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Madanapalle Institute of Technology & Science (MITS )",
+      "state": "Andhra Pradesh",
+      "row": 645,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Maharashtra Institute of Technology University of Meghalaya(Formerly University of Technology & Management)",
+      "state": "Meghalaya",
+      "row": 675,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Maharishi Markandeshwar",
+      "state": "Haryana",
+      "row": 684,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Mahatma Gandhi Rural Development and Panchayat Raj University",
+      "state": "Karnataka",
+      "row": 698,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Mahatma Jyotiba Phule Rohilkhand University",
+      "state": "Uttar Pradesh",
+      "row": 706,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Mind Power University",
+      "state": "Uttarakhand",
+      "row": 756,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Morarji Desai National Institute of Yoga",
+      "state": "Delhi",
+      "row": 767,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Mumbai University",
+      "state": "Maharashtra",
+      "row": 771,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "National Academy of Legal Studies & Research University",
+      "state": "Telangana",
+      "row": 781,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "National Law University Tripura",
+      "state": "Tripura",
+      "row": 799,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Netaji Subhash Chandra Bose Institute of Higher Learning",
+      "state": "Andaman and Nicobar Islands",
+      "row": 812,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "NIST University",
+      "state": "Odisha",
+      "row": 821,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Odia University",
+      "state": "Odisha",
+      "row": 836,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "P K Das Institute of Social Sciences, Health Sciences and Technology",
+      "state": "Tamil Nadu",
+      "row": 846,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "People's University",
+      "state": "Madhya Pradesh",
+      "row": 863,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Ponnaiyah Ramajayam Institute of Science & Technology (PRIST)",
+      "state": "Tamil Nadu",
+      "row": 873,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Prestige University",
+      "state": "Madhya Pradesh",
+      "row": 882,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Radha Govind University",
+      "state": "Uttar Pradesh",
+      "row": 900,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Raffles University",
+      "state": "Rajasthan",
+      "row": 901,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Raja Shankar Shah University, Chhindwara",
+      "state": "Madhya Pradesh",
+      "row": 909,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Ram Krishna Dharmarth Foundation (RKDF) University",
+      "state": "Jharkhand",
+      "row": 923,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Ramdeobaba University",
+      "state": "Maharashtra",
+      "row": 928,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Rani Awantibai Lodhi Vishwavidyalaya",
+      "state": "Madhya Pradesh",
+      "row": 930,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Rani Rashmoni Green University(formerly West Bengal Green University.)",
+      "state": "West Bengal",
+      "row": 934,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Rathinam Global",
+      "state": "Tamil Nadu",
+      "row": 937,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Rayat Bahra Professional University, Hoshiarpur",
+      "state": "Punjab",
+      "row": 940,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Sant Longowal Institute of Engineering and Technology",
+      "state": "Punjab",
+      "row": 978,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Santosh",
+      "state": "Uttar Pradesh",
+      "row": 979,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Saroj International University",
+      "state": "Uttar Pradesh",
+      "row": 991,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Saveetha Amaravati University",
+      "state": "Andhra Pradesh",
+      "row": 998,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "SDGI Global University",
+      "state": "Uttar Pradesh",
+      "row": 1002,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Shri Davara University",
+      "state": "Chhattisgarh",
+      "row": 1025,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Sikkim Global Technical University",
+      "state": "Sikkim",
+      "row": 1056,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Silicon University",
+      "state": "Odisha",
+      "row": 1067,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Sir J.J.School of  Art, Architecture & Design, Mumbai",
+      "state": "Maharashtra",
+      "row": 1071,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Sports University of Haryana",
+      "state": "Haryana",
+      "row": 1084,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Sri Karan Narendra Agriculture University",
+      "state": "Rajasthan",
+      "row": 1097,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Sri Sri Aniruddhdeva Sports University",
+      "state": "Assam",
+      "row": 1108,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Sri Venkateshwara University",
+      "state": "Sikkim",
+      "row": 1110,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "SRM University",
+      "state": "Andhra Pradesh",
+      "row": 1119,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "St. Aloysius",
+      "state": "Karnataka",
+      "row": 1121,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "St. Mary's Rehabilitation University",
+      "state": "Telangana",
+      "row": 1125,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Swami Vivekanand University",
+      "state": "Assam",
+      "row": 1139,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Swami Vivekanand University",
+      "state": "Madhya Pradesh",
+      "row": 1140,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Swami Vivekananda Yoga Anusandhana Samsthana",
+      "state": "Karnataka",
+      "row": 1143,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Symbiosis University of Applied Sciences (SUAS)",
+      "state": "Madhya Pradesh",
+      "row": 1149,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Tamil University",
+      "state": "Tamil Nadu",
+      "row": 1157,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Tamilnadu National Law University",
+      "state": "Tamil Nadu",
+      "row": 1161,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Thakur College of Engineering and Technology (TCET)",
+      "state": "Maharashtra",
+      "row": 1175,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "The Rajasthan University of Veterinary and Animal Sciences (Jobner) Jaipur",
+      "state": "Rajasthan",
+      "row": 1202,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "The University of North West Himalayas",
+      "state": "Uttarakhand",
+      "row": 1207,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Universal SkillTech University",
+      "state": "Maharashtra",
+      "row": 1224,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "University of Agricultural Sciences",
+      "state": "Karnataka",
+      "row": 1225,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "University of Agricultural Sciences, Mandya",
+      "state": "Karnataka",
+      "row": 1228,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "University of Design, Innovation and Technology",
+      "state": "Haryana",
+      "row": 1231,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "University of Science & Technology, Meghalaya",
+      "state": "Meghalaya",
+      "row": 1243,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Uttarakhand Technical University",
+      "state": "Uttarakhand",
+      "row": 1256,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Vidya Sagar University",
+      "state": "West Bengal",
+      "row": 1276,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Vignan's Foundation for Science, Technology and Research",
+      "state": "Andhra Pradesh",
+      "row": 1279,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Vikram Dev University, Jeypore",
+      "state": "Odisha",
+      "row": 1282,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Logistic regression",
+      "name": "Vivek University",
+      "state": "Uttar Pradesh",
+      "row": 1293,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Acharaya N.G.Ranga Agricultural University",
+      "state": "Andhra Pradesh",
+      "row": 10,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Alard University",
+      "state": "Maharashtra",
+      "row": 30,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Amaltas University",
+      "state": "Madhya Pradesh",
+      "row": 35,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Amity University",
+      "state": "Karnataka",
+      "row": 36,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Amity University",
+      "state": "Bihar",
+      "row": 38,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Amity University",
+      "state": "Maharashtra",
+      "row": 39,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Amity University",
+      "state": "Rajasthan",
+      "row": 43,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "AMITY University",
+      "state": "Haryana",
+      "row": 45,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Andhra Kesari University",
+      "state": "Andhra Pradesh",
+      "row": 51,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Auniati University",
+      "state": "Assam",
+      "row": 91,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Babasaheb Bhimrao Ambedkar University",
+      "state": "Uttar Pradesh",
+      "row": 107,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Babu Banarasi Das University",
+      "state": "Uttar Pradesh",
+      "row": 108,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Babu Dinesh Singh University",
+      "state": "Jharkhand",
+      "row": 109,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Bharti Vishwavidyalay",
+      "state": "Chhattisgarh",
+      "row": 137,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Bhatkhande Sanskriti Vishwavidyalaya",
+      "state": "Uttar Pradesh",
+      "row": 139,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Bihar Sports University",
+      "state": "Bihar",
+      "row": 148,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Birla Institute of Technology & Science",
+      "state": "Rajasthan",
+      "row": 157,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Bongaigaon University",
+      "state": "Assam",
+      "row": 165,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Chaitanya",
+      "state": "Telangana",
+      "row": 203,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Chaudhary Sarwan Kumar Himachal Pradesh Krishi Vishvavidyalaya",
+      "state": "Himachal Pradesh",
+      "row": 215,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Chhattisgarh Kamdhenu Vishwavidyalaya",
+      "state": "Chhattisgarh",
+      "row": 220,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Deen Bandhu Chhotu Ram University of Sciences & Technology",
+      "state": "Haryana",
+      "row": 257,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Delhi Sports University",
+      "state": "Delhi",
+      "row": 262,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Dr Y. S. R. Architecture & Fine Arts University",
+      "state": "Andhra Pradesh",
+      "row": 287,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Dr. Homi Bhabha State University",
+      "state": "Maharashtra",
+      "row": 305,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Dr. P. A. Inamdar University",
+      "state": "Maharashtra",
+      "row": 309,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Dr. RVR NRI Institute of Technology",
+      "state": "Andhra Pradesh",
+      "row": 317,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Gati Shakti Vishwavidyalaya",
+      "state": "Gujarat",
+      "row": 359,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Girijananda Chowdhury University",
+      "state": "Assam",
+      "row": 365,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Guru Gobind Singh Indraprastha Vishwavidyalaya",
+      "state": "Delhi",
+      "row": 390,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Guru Jambeshwar University of Science and Technology",
+      "state": "Haryana",
+      "row": 391,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Guru Jambheshwar University",
+      "state": "Uttar Pradesh",
+      "row": 392,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Gyanmanjari Innovative University",
+      "state": "Gujarat",
+      "row": 401,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Hemchand Yadav Vishwavidyalaya(Earlier known as Durg Vishwavidyalaya)",
+      "state": "Chhattisgarh",
+      "row": 411,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Hemvati Nandan Bahuguna Garhwal University",
+      "state": "Uttarakhand",
+      "row": 413,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Himachal Pradesh National Law University",
+      "state": "Himachal Pradesh",
+      "row": 416,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "HRIT University",
+      "state": "Uttar Pradesh",
+      "row": 424,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "I.E.C. (India Education Centre) University",
+      "state": "Himachal Pradesh",
+      "row": 426,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Indain Institute of Foreigen Trade",
+      "state": "Delhi",
+      "row": 441,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "India International University of Legal Education and Research",
+      "state": "Goa",
+      "row": 442,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Indian Association for the Cultivation of Science (IACS)",
+      "state": "West Bengal",
+      "row": 444,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Indian Institute of Mass Communication (IIMC)",
+      "state": "Delhi",
+      "row": 448,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Indira Gandhi Technological and Medical Science University",
+      "state": "Arunachal Pradesh",
+      "row": 460,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Indira University",
+      "state": "Maharashtra",
+      "row": 463,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Institute of Infrastructure Technology Research and Management",
+      "state": "Gujarat",
+      "row": 471,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Jai Minesh Adivasi University",
+      "state": "Rajasthan",
+      "row": 502,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Jawaharlal Nehru Architecture and Fine Arts University",
+      "state": "Telangana",
+      "row": 515,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Jayoti Vidyapeet Women's University",
+      "state": "Rajasthan",
+      "row": 522,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "JSPM University",
+      "state": "Maharashtra",
+      "row": 538,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Junagarh Agricultural University",
+      "state": "Gujarat",
+      "row": 542,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "K. D. University, Mathura, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "row": 544,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Kerala University of Health Sciences",
+      "state": "Kerala",
+      "row": 589,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "King Georges Medical University",
+      "state": "Uttar Pradesh",
+      "row": 597,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Koppal University",
+      "state": "Karnataka",
+      "row": 605,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Krishna Vishwa Vidyapeeth",
+      "state": "Maharashtra",
+      "row": 613,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Lamrin Tech Skills University",
+      "state": "Punjab",
+      "row": 626,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Maa Manikeshwari University (Formerly Kalahandi University)",
+      "state": "Odisha",
+      "row": 640,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Madanapalle Institute of Technology & Science (MITS )",
+      "state": "Andhra Pradesh",
+      "row": 645,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Maharashtra Institute of Technology University of Meghalaya(Formerly University of Technology & Management)",
+      "state": "Meghalaya",
+      "row": 675,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Maharishi Markandeshwar",
+      "state": "Haryana",
+      "row": 684,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Mahatma Gandhi Rural Development and Panchayat Raj University",
+      "state": "Karnataka",
+      "row": 698,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Mahatma Jyotiba Phule Rohilkhand University",
+      "state": "Uttar Pradesh",
+      "row": 706,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Mind Power University",
+      "state": "Uttarakhand",
+      "row": 756,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Morarji Desai National Institute of Yoga",
+      "state": "Delhi",
+      "row": 767,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Mumbai University",
+      "state": "Maharashtra",
+      "row": 771,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "National Academy of Legal Studies & Research University",
+      "state": "Telangana",
+      "row": 781,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "National Law University Tripura",
+      "state": "Tripura",
+      "row": 799,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Netaji Subhash Chandra Bose Institute of Higher Learning",
+      "state": "Andaman and Nicobar Islands",
+      "row": 812,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "NIST University",
+      "state": "Odisha",
+      "row": 821,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Odia University",
+      "state": "Odisha",
+      "row": 836,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "P K Das Institute of Social Sciences, Health Sciences and Technology",
+      "state": "Tamil Nadu",
+      "row": 846,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "People's University",
+      "state": "Madhya Pradesh",
+      "row": 863,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Ponnaiyah Ramajayam Institute of Science & Technology (PRIST)",
+      "state": "Tamil Nadu",
+      "row": 873,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Prestige University",
+      "state": "Madhya Pradesh",
+      "row": 882,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Radha Govind University",
+      "state": "Uttar Pradesh",
+      "row": 900,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Raffles University",
+      "state": "Rajasthan",
+      "row": 901,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Raja Shankar Shah University, Chhindwara",
+      "state": "Madhya Pradesh",
+      "row": 909,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Ram Krishna Dharmarth Foundation (RKDF) University",
+      "state": "Jharkhand",
+      "row": 923,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Ramdeobaba University",
+      "state": "Maharashtra",
+      "row": 928,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Rani Awantibai Lodhi Vishwavidyalaya",
+      "state": "Madhya Pradesh",
+      "row": 930,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Rani Rashmoni Green University(formerly West Bengal Green University.)",
+      "state": "West Bengal",
+      "row": 934,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Rathinam Global",
+      "state": "Tamil Nadu",
+      "row": 937,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Rayat Bahra Professional University, Hoshiarpur",
+      "state": "Punjab",
+      "row": 940,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Sant Longowal Institute of Engineering and Technology",
+      "state": "Punjab",
+      "row": 978,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Santosh",
+      "state": "Uttar Pradesh",
+      "row": 979,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Saroj International University",
+      "state": "Uttar Pradesh",
+      "row": 991,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Saveetha Amaravati University",
+      "state": "Andhra Pradesh",
+      "row": 998,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "SDGI Global University",
+      "state": "Uttar Pradesh",
+      "row": 1002,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Shri Davara University",
+      "state": "Chhattisgarh",
+      "row": 1025,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Sikkim Global Technical University",
+      "state": "Sikkim",
+      "row": 1056,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Silicon University",
+      "state": "Odisha",
+      "row": 1067,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Sir J.J.School of  Art, Architecture & Design, Mumbai",
+      "state": "Maharashtra",
+      "row": 1071,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Sports University of Haryana",
+      "state": "Haryana",
+      "row": 1084,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Sri Karan Narendra Agriculture University",
+      "state": "Rajasthan",
+      "row": 1097,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Sri Sri Aniruddhdeva Sports University",
+      "state": "Assam",
+      "row": 1108,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Sri Venkateshwara University",
+      "state": "Sikkim",
+      "row": 1110,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "SRM University",
+      "state": "Andhra Pradesh",
+      "row": 1119,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "St. Aloysius",
+      "state": "Karnataka",
+      "row": 1121,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "St. Mary's Rehabilitation University",
+      "state": "Telangana",
+      "row": 1125,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Swami Vivekanand University",
+      "state": "Assam",
+      "row": 1139,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Swami Vivekanand University",
+      "state": "Madhya Pradesh",
+      "row": 1140,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Swami Vivekananda Yoga Anusandhana Samsthana",
+      "state": "Karnataka",
+      "row": 1143,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Symbiosis University of Applied Sciences (SUAS)",
+      "state": "Madhya Pradesh",
+      "row": 1149,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Tamil University",
+      "state": "Tamil Nadu",
+      "row": 1157,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Tamilnadu National Law University",
+      "state": "Tamil Nadu",
+      "row": 1161,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Thakur College of Engineering and Technology (TCET)",
+      "state": "Maharashtra",
+      "row": 1175,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "The Rajasthan University of Veterinary and Animal Sciences (Jobner) Jaipur",
+      "state": "Rajasthan",
+      "row": 1202,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "The University of North West Himalayas",
+      "state": "Uttarakhand",
+      "row": 1207,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Universal SkillTech University",
+      "state": "Maharashtra",
+      "row": 1224,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "University of Agricultural Sciences",
+      "state": "Karnataka",
+      "row": 1225,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "University of Agricultural Sciences, Mandya",
+      "state": "Karnataka",
+      "row": 1228,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "University of Design, Innovation and Technology",
+      "state": "Haryana",
+      "row": 1231,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "University of Science & Technology, Meghalaya",
+      "state": "Meghalaya",
+      "row": 1243,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Uttarakhand Technical University",
+      "state": "Uttarakhand",
+      "row": 1256,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Vidya Sagar University",
+      "state": "West Bengal",
+      "row": 1276,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Vignan's Foundation for Science, Technology and Research",
+      "state": "Andhra Pradesh",
+      "row": 1279,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Vikram Dev University, Jeypore",
+      "state": "Odisha",
+      "row": 1282,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Random forest",
+      "name": "Vivek University",
+      "state": "Uttar Pradesh",
+      "row": 1293,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Acharaya N.G.Ranga Agricultural University",
+      "state": "Andhra Pradesh",
+      "row": 10,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Alard University",
+      "state": "Maharashtra",
+      "row": 30,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Amaltas University",
+      "state": "Madhya Pradesh",
+      "row": 35,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Amity University",
+      "state": "Karnataka",
+      "row": 36,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Amity University",
+      "state": "Bihar",
+      "row": 38,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Amity University",
+      "state": "Maharashtra",
+      "row": 39,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Amity University",
+      "state": "Rajasthan",
+      "row": 43,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "AMITY University",
+      "state": "Haryana",
+      "row": 45,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Andhra Kesari University",
+      "state": "Andhra Pradesh",
+      "row": 51,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Auniati University",
+      "state": "Assam",
+      "row": 91,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Babasaheb Bhimrao Ambedkar University",
+      "state": "Uttar Pradesh",
+      "row": 107,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Babu Banarasi Das University",
+      "state": "Uttar Pradesh",
+      "row": 108,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Babu Dinesh Singh University",
+      "state": "Jharkhand",
+      "row": 109,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Bharti Vishwavidyalay",
+      "state": "Chhattisgarh",
+      "row": 137,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Bhatkhande Sanskriti Vishwavidyalaya",
+      "state": "Uttar Pradesh",
+      "row": 139,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Bihar Sports University",
+      "state": "Bihar",
+      "row": 148,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Birla Institute of Technology & Science",
+      "state": "Rajasthan",
+      "row": 157,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Bongaigaon University",
+      "state": "Assam",
+      "row": 165,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Chaitanya",
+      "state": "Telangana",
+      "row": 203,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Chaudhary Sarwan Kumar Himachal Pradesh Krishi Vishvavidyalaya",
+      "state": "Himachal Pradesh",
+      "row": 215,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Chhattisgarh Kamdhenu Vishwavidyalaya",
+      "state": "Chhattisgarh",
+      "row": 220,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Deen Bandhu Chhotu Ram University of Sciences & Technology",
+      "state": "Haryana",
+      "row": 257,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Delhi Sports University",
+      "state": "Delhi",
+      "row": 262,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Dr Y. S. R. Architecture & Fine Arts University",
+      "state": "Andhra Pradesh",
+      "row": 287,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Dr. Homi Bhabha State University",
+      "state": "Maharashtra",
+      "row": 305,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Dr. P. A. Inamdar University",
+      "state": "Maharashtra",
+      "row": 309,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Dr. RVR NRI Institute of Technology",
+      "state": "Andhra Pradesh",
+      "row": 317,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Gati Shakti Vishwavidyalaya",
+      "state": "Gujarat",
+      "row": 359,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Girijananda Chowdhury University",
+      "state": "Assam",
+      "row": 365,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Guru Gobind Singh Indraprastha Vishwavidyalaya",
+      "state": "Delhi",
+      "row": 390,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Guru Jambeshwar University of Science and Technology",
+      "state": "Haryana",
+      "row": 391,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Guru Jambheshwar University",
+      "state": "Uttar Pradesh",
+      "row": 392,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Gyanmanjari Innovative University",
+      "state": "Gujarat",
+      "row": 401,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Hemchand Yadav Vishwavidyalaya(Earlier known as Durg Vishwavidyalaya)",
+      "state": "Chhattisgarh",
+      "row": 411,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Hemvati Nandan Bahuguna Garhwal University",
+      "state": "Uttarakhand",
+      "row": 413,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Himachal Pradesh National Law University",
+      "state": "Himachal Pradesh",
+      "row": 416,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "HRIT University",
+      "state": "Uttar Pradesh",
+      "row": 424,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "I.E.C. (India Education Centre) University",
+      "state": "Himachal Pradesh",
+      "row": 426,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Indain Institute of Foreigen Trade",
+      "state": "Delhi",
+      "row": 441,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "India International University of Legal Education and Research",
+      "state": "Goa",
+      "row": 442,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Indian Association for the Cultivation of Science (IACS)",
+      "state": "West Bengal",
+      "row": 444,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Indian Institute of Mass Communication (IIMC)",
+      "state": "Delhi",
+      "row": 448,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Indira Gandhi Technological and Medical Science University",
+      "state": "Arunachal Pradesh",
+      "row": 460,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Indira University",
+      "state": "Maharashtra",
+      "row": 463,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Institute of Infrastructure Technology Research and Management",
+      "state": "Gujarat",
+      "row": 471,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Jai Minesh Adivasi University",
+      "state": "Rajasthan",
+      "row": 502,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Jawaharlal Nehru Architecture and Fine Arts University",
+      "state": "Telangana",
+      "row": 515,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Jayoti Vidyapeet Women's University",
+      "state": "Rajasthan",
+      "row": 522,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "JSPM University",
+      "state": "Maharashtra",
+      "row": 538,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Junagarh Agricultural University",
+      "state": "Gujarat",
+      "row": 542,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "K. D. University, Mathura, Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "row": 544,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Kerala University of Health Sciences",
+      "state": "Kerala",
+      "row": 589,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "King Georges Medical University",
+      "state": "Uttar Pradesh",
+      "row": 597,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Koppal University",
+      "state": "Karnataka",
+      "row": 605,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Krishna Vishwa Vidyapeeth",
+      "state": "Maharashtra",
+      "row": 613,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Lamrin Tech Skills University",
+      "state": "Punjab",
+      "row": 626,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Maa Manikeshwari University (Formerly Kalahandi University)",
+      "state": "Odisha",
+      "row": 640,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Madanapalle Institute of Technology & Science (MITS )",
+      "state": "Andhra Pradesh",
+      "row": 645,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Maharashtra Institute of Technology University of Meghalaya(Formerly University of Technology & Management)",
+      "state": "Meghalaya",
+      "row": 675,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Maharishi Markandeshwar",
+      "state": "Haryana",
+      "row": 684,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Mahatma Gandhi Rural Development and Panchayat Raj University",
+      "state": "Karnataka",
+      "row": 698,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Mahatma Jyotiba Phule Rohilkhand University",
+      "state": "Uttar Pradesh",
+      "row": 706,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Mind Power University",
+      "state": "Uttarakhand",
+      "row": 756,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Morarji Desai National Institute of Yoga",
+      "state": "Delhi",
+      "row": 767,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Mumbai University",
+      "state": "Maharashtra",
+      "row": 771,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "National Academy of Legal Studies & Research University",
+      "state": "Telangana",
+      "row": 781,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "National Law University Tripura",
+      "state": "Tripura",
+      "row": 799,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Netaji Subhash Chandra Bose Institute of Higher Learning",
+      "state": "Andaman and Nicobar Islands",
+      "row": 812,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "NIST University",
+      "state": "Odisha",
+      "row": 821,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Odia University",
+      "state": "Odisha",
+      "row": 836,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "P K Das Institute of Social Sciences, Health Sciences and Technology",
+      "state": "Tamil Nadu",
+      "row": 846,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "People's University",
+      "state": "Madhya Pradesh",
+      "row": 863,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Ponnaiyah Ramajayam Institute of Science & Technology (PRIST)",
+      "state": "Tamil Nadu",
+      "row": 873,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Prestige University",
+      "state": "Madhya Pradesh",
+      "row": 882,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Radha Govind University",
+      "state": "Uttar Pradesh",
+      "row": 900,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Raffles University",
+      "state": "Rajasthan",
+      "row": 901,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Raja Shankar Shah University, Chhindwara",
+      "state": "Madhya Pradesh",
+      "row": 909,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Ram Krishna Dharmarth Foundation (RKDF) University",
+      "state": "Jharkhand",
+      "row": 923,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Ramdeobaba University",
+      "state": "Maharashtra",
+      "row": 928,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Rani Awantibai Lodhi Vishwavidyalaya",
+      "state": "Madhya Pradesh",
+      "row": 930,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Rani Rashmoni Green University(formerly West Bengal Green University.)",
+      "state": "West Bengal",
+      "row": 934,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Rathinam Global",
+      "state": "Tamil Nadu",
+      "row": 937,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Rayat Bahra Professional University, Hoshiarpur",
+      "state": "Punjab",
+      "row": 940,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Sant Longowal Institute of Engineering and Technology",
+      "state": "Punjab",
+      "row": 978,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Santosh",
+      "state": "Uttar Pradesh",
+      "row": 979,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Saroj International University",
+      "state": "Uttar Pradesh",
+      "row": 991,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Saveetha Amaravati University",
+      "state": "Andhra Pradesh",
+      "row": 998,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "SDGI Global University",
+      "state": "Uttar Pradesh",
+      "row": 1002,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Shri Davara University",
+      "state": "Chhattisgarh",
+      "row": 1025,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Sikkim Global Technical University",
+      "state": "Sikkim",
+      "row": 1056,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Silicon University",
+      "state": "Odisha",
+      "row": 1067,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Sir J.J.School of  Art, Architecture & Design, Mumbai",
+      "state": "Maharashtra",
+      "row": 1071,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Sports University of Haryana",
+      "state": "Haryana",
+      "row": 1084,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Sri Karan Narendra Agriculture University",
+      "state": "Rajasthan",
+      "row": 1097,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Sri Sri Aniruddhdeva Sports University",
+      "state": "Assam",
+      "row": 1108,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Sri Venkateshwara University",
+      "state": "Sikkim",
+      "row": 1110,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "SRM University",
+      "state": "Andhra Pradesh",
+      "row": 1119,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "St. Aloysius",
+      "state": "Karnataka",
+      "row": 1121,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "St. Mary's Rehabilitation University",
+      "state": "Telangana",
+      "row": 1125,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Swami Vivekanand University",
+      "state": "Assam",
+      "row": 1139,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Swami Vivekanand University",
+      "state": "Madhya Pradesh",
+      "row": 1140,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Swami Vivekananda Yoga Anusandhana Samsthana",
+      "state": "Karnataka",
+      "row": 1143,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Symbiosis University of Applied Sciences (SUAS)",
+      "state": "Madhya Pradesh",
+      "row": 1149,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Tamil University",
+      "state": "Tamil Nadu",
+      "row": 1157,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Tamilnadu National Law University",
+      "state": "Tamil Nadu",
+      "row": 1161,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Thakur College of Engineering and Technology (TCET)",
+      "state": "Maharashtra",
+      "row": 1175,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "The Rajasthan University of Veterinary and Animal Sciences (Jobner) Jaipur",
+      "state": "Rajasthan",
+      "row": 1202,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "The University of North West Himalayas",
+      "state": "Uttarakhand",
+      "row": 1207,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Universal SkillTech University",
+      "state": "Maharashtra",
+      "row": 1224,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "University of Agricultural Sciences",
+      "state": "Karnataka",
+      "row": 1225,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "University of Agricultural Sciences, Mandya",
+      "state": "Karnataka",
+      "row": 1228,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "University of Design, Innovation and Technology",
+      "state": "Haryana",
+      "row": 1231,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "University of Science & Technology, Meghalaya",
+      "state": "Meghalaya",
+      "row": 1243,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Uttarakhand Technical University",
+      "state": "Uttarakhand",
+      "row": 1256,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Vidya Sagar University",
+      "state": "West Bengal",
+      "row": 1276,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Vignan's Foundation for Science, Technology and Research",
+      "state": "Andhra Pradesh",
+      "row": 1279,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Vikram Dev University, Jeypore",
+      "state": "Odisha",
+      "row": 1282,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    },
+    {
+      "model": "Support vector machine",
+      "name": "Vivek University",
+      "state": "Uttar Pradesh",
+      "row": 1293,
+      "source": "https://www.ugc.gov.in/universitydetails/university?type=MuOh4z0uqRaY2k8Ag10I0g==",
+      "review": "pending"
+    }
+  ]
+}

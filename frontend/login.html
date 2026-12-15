@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fake Institution Detector · Team 023</title>
+<link rel="stylesheet" href="style.css?v=9">
+<script defer src="accounts.js?v=9"></script>
+<script defer src="scene.js?v=9"></script></head>
+<body class="login-page">
+<main><div class="poster"><canvas aria-hidden="true"></canvas></div><div class="entry"><nav><strong><span class="logo">✓</span>Fake Institution Detector</strong></nav>
+<section id="auth" aria-labelledby="auth-title">
+  <h2 id="auth-title">Log in</h2><p>Check recognition records, review warnings and save your verification reports.</p>
+  <form id="credentials" method="post" action="/api/auth/login">
+    <label>Username
+      <input placeholder="Enter your username" name="username" autocomplete="username" required pattern="[a-zA-Z0-9_]{3,32}" maxlength="32" autofocus>
+    </label>
+    <small>3–32 letters, numbers or underscores</small>
+    <div class="secret"><label>Password
+      <input id="password" placeholder="Enter your password" name="password" type="password" autocomplete="current-password" required minlength="12" maxlength="128">
+    </label>
+    <button type="button" id="reveal" aria-controls="password">Show</button></div><small>Use at least 12 characters</small>
+    <label id="repeat" hidden>Confirm password
+      <input name="confirmation" type="password" autocomplete="new-password" maxlength="128">
+    </label>
+    <p role="alert" id="auth-error"></p>
+    <button id="continue">Log in</button>
+  </form>
+  <button id="switch"></button>
+</section>
+<div class="credit">Built by Team 023.</div></div></main>
+</body></html>

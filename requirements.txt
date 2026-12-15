@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+rapidfuzz
+python-whois
+numpy
+opencv-python-headless
+python-multipart
+vercel-blob==0.6.4
+reportlab>=4.4,<5

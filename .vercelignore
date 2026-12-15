@@ -1,0 +1,17 @@
+.packages/
+.venv/
+.vscode/
+.pytest_cache/
+**/__pycache__/
+*.sqlite*
+data/*.sqlite*
+import_autonomy.py
+data/labelled_set.csv
+tests/
+*.md
+evaluate.py
+export_labels.py
+import_directory.py
+import_snapshot.py
+requirements-dev.txt
+.env*
