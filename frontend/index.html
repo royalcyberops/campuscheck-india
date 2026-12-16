@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fake Institution Detector · Team 023</title>
-<link rel="stylesheet" href="style.css?v=9">
+<title data-i18n="page.title">Fake Institution Detector</title>
+<link rel="stylesheet" href="style.css?v=10">
 <script defer src="accounts.js?v=9"></script>
 <script>
 // Keep a slow script download from sending the optional admission fields in a GET.
@@ -15,41 +15,45 @@ document.addEventListener('submit', event => {
   event.target.querySelector('button').textContent = 'Loading…'
 })
 </script>
-<script defer src="app.js?v=10" onerror="document.querySelector('#output').textContent='Search failed to load. Refresh to retry.'"></script>
+<script defer src="translations.js?v=1"></script>
+<script defer src="app.js?v=11" onerror="document.querySelector('#output').textContent='Search failed to load. Refresh to retry.'"></script>
 <script defer src="reports.js?v=9"></script>
 <script defer src="scene.js?v=9"></script></head>
 <body>
-<header><nav><strong><span class="logo">✓</span>Fake Institution Detector</strong>
-<div><button id="sources">Data sources</button><button id="help">How it works ↗</button>
-
-<button id="history">My reports</button><button id="admin" hidden>Research</button>
-<span id="account" hidden></span><button id="logout">Log out</button></div></nav></header>
+<header><nav><strong><span class="logo">✓</span><span data-i18n="nav.brand">Fake Institution Detector</span></strong>
+<div><button id="sources" data-i18n="nav.sources">Data sources</button><button id="help" data-i18n="nav.help">How it works ↗</button>
+<button id="history" data-i18n="nav.reports">My reports</button><button id="admin" hidden data-i18n="nav.research">Research</button>
+<span id="account" hidden></span><button id="logout" data-i18n="nav.logout">Log out</button>
+<label class="language-switch" for="language"><span data-i18n="language.label">Language</span>
+<select id="language" aria-label="Language" data-i18n-aria-label="language.label">
+<option value="en">English</option><option value="hi">हिन्दी</option><option value="kn">ಕನ್ನಡ</option>
+</select></label></div></nav></header>
 <main>
 <section id="hero"><canvas aria-hidden="true"></canvas><div class="work">
 <div class="tag"><i></i> INDIA &nbsp; / &nbsp; TEAM 023</div>
-<h1>Check an <em>institution.</em></h1>
-<p>Review an Indian university, college or standalone institute before paying fees.</p>
-<form id="search"><label for="query">Institution name, AISHE code or website</label><input id="query" name="q" required minlength="2" maxlength="300" placeholder="Name, code or URL" autocomplete="off"><button>Verify &nbsp; →</button></form>
-<div class="examples">Try <button>Mangalore University</button><button>du.ac.in</button><button>Global Human Peace University</button><button>Jain College of Engineering</button></div>
-</div><details id="fields"><summary>Programme, website and admission details</summary>
+<h1 data-i18n="hero.title">Check an institution.</h1>
+<p data-i18n="hero.description">Review an Indian university, college or standalone institute before paying fees.</p>
+<form id="search"><label for="query" data-i18n="search.label">Institution name, AISHE code or website</label><input id="query" name="q" required minlength="2" maxlength="300" placeholder="Name, code or URL" data-i18n-placeholder="search.placeholder" autocomplete="off"><button data-i18n="search.submit">Verify →</button></form>
+<div class="examples"><span data-i18n="examples.label">Try</span> <button>Mangalore University</button><button>du.ac.in</button><button>Global Human Peace University</button><button>Jain College of Engineering</button></div>
+</div><details id="fields"><summary data-i18n="fields.summary">Programme, website and admission details</summary>
 <div class="grid">
-<label>Programme or branch<input form="search" name="programme" placeholder="e.g. CSE or Mechatronics" maxlength="160"></label>
-<label>Admission year starting in<input form="search" name="year" type="number" min="1900" max="2100" value="2026" required></label>
-<label>Claimed website<input form="search" name="website" placeholder="college.ac.in"></label>
-<label>Contact email<input form="search" name="email" type="email" placeholder="office@college.ac.in"></label>
-<label>Claimed founding year<input form="search" name="founded" type="number" min="1800"></label>
-<label>AICTE approval QR image<input id="image" type="file" accept="image/*"></label>
-<label>Decoded QR destination<input name="qr" form="search" placeholder="https://…" maxlength="1500"></label>
-<label>Admission offer<textarea name="offer" form="search" maxlength="8000" placeholder="Paste the admission message"></textarea></label>
+<label><span data-i18n="field.programme">Programme or branch</span><input form="search" name="programme" placeholder="e.g. CSE or Mechatronics" data-i18n-placeholder="field.programme.placeholder" maxlength="160"></label>
+<label><span data-i18n="field.year">Admission year starting in</span><input form="search" name="year" type="number" min="1900" max="2100" value="2026" required></label>
+<label><span data-i18n="field.website">Claimed website</span><input form="search" name="website" placeholder="college.ac.in" data-i18n-placeholder="field.website.placeholder"></label>
+<label><span data-i18n="field.email">Contact email</span><input form="search" name="email" type="email" placeholder="office@college.ac.in" data-i18n-placeholder="field.email.placeholder"></label>
+<label><span data-i18n="field.founded">Claimed founding year</span><input form="search" name="founded" type="number" min="1800"></label>
+<label><span data-i18n="field.qrImage">AICTE approval QR image</span><input id="image" type="file" accept="image/*"></label>
+<label><span data-i18n="field.qrLink">Decoded QR destination</span><input name="qr" form="search" placeholder="https://…" data-i18n-placeholder="field.qrLink.placeholder" maxlength="1500"></label>
+<label><span data-i18n="field.offer">Admission offer</span><textarea name="offer" form="search" maxlength="8000" placeholder="Paste the admission message" data-i18n-placeholder="field.offer.placeholder"></textarea></label>
 </div>
 <span id="scan" role="status"></span>
-<button form="search">Check details →</button><button type="reset" form="search">Clear fields</button>
+<button form="search" data-i18n="field.checkDetails">Check details →</button><button type="reset" form="search" data-i18n="field.clear">Clear fields</button>
 </details>
 </section>
 <section id="personal" hidden></section>
 <section id="output" aria-live="polite"></section>
-<section id="recent" hidden><div class="row"><h2>Recent reports</h2><button>View all →</button></div><div class="items"></div></section><section id="coverage"><h2>Registry coverage</h2><div id="cards"></div></section>
-<footer>Built by Team 023. <span id="date"></span></footer>
+<section id="recent" hidden><div class="row"><h2 data-i18n="recent.title">Recent reports</h2><button data-i18n="recent.viewAll">View all →</button></div><div class="items"></div></section><section id="coverage"><h2 data-i18n="coverage.title">Registry coverage</h2><div id="cards"></div></section>
+<footer><span data-i18n="footer.credit">Built by Team 023.</span> <span id="date"></span></footer>
 </main>
-<dialog><button id="close" aria-label="Close">×</button><h2></h2><div></div></dialog>
+<dialog><button id="close" aria-label="Close" data-i18n-aria-label="dialog.close">×</button><h2></h2><div></div></dialog>
 </body></html>
