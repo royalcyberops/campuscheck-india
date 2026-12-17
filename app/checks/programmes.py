@@ -11,8 +11,11 @@ EOA = "https://www.jce.ac.in/docu/EOAReport202627.PDF"
 VTU = "https://jce.ac.in/docu/vtu_aff_2026.pdf"
 MITE = "https://mite.ac.in/wp-content/uploads/2025/05/NBA-and-NAAC-Mandatory-disclosure-01-May-2025.pdf"
 NIRF = "https://www.nirfindia.org/Rankings/2025/UniversityRanking.html"
+NAAC = "https://www.naac.gov.in/"
 with (DATA / "registries/nirf.csv").open(encoding="utf8") as stream:
     ranks = {r["code"]: r for r in csv.DictReader(stream)}
+with (DATA / "registries/naac.csv").open(encoding="utf8") as stream:
+    naac_records = {r["code"]: r for r in csv.DictReader(stream)}
 
 courses = {
     "Computer Science and Engineering": "CSE",
@@ -38,7 +41,39 @@ def canonical(value):
             return name
     return value.strip()
 
-def check(code, programme, year):
+def check_naac(code, ambiguous=False):
+    """Return the NAAC grade evidence dict for a resolved AISHE code."""
+    row = naac_records.get(code) if code else None
+    if row is None:
+        if ambiguous:
+            return result(
+                "NAAC grade",
+                "unknown",
+                "Ambiguous institution match; select a unique AISHE identifier before checking NAAC grade.",
+                "NAAC",
+                NAAC,
+            )
+        detail = (
+            f"No current grade confirmed in the sample for {code}."
+            if code
+            else "No current grade confirmed in the sample."
+        )
+        return result("NAAC grade", "unknown", detail, "NAAC", NAAC)
+
+    start = date.fromisoformat(row["valid_from"])
+    end = date.fromisoformat(row["valid_to"])
+    active = start <= date.today() <= end
+    detail = (
+        f"{row['code']} · {row['grade']} ({row['cgpa']} CGPA) · "
+        f"Cycle {row['cycle']} · valid {row['valid_from']} to {row['valid_to']}"
+    )
+    if not active:
+        detail += " · Expired; check renewal."
+    detail += f" · Retrieved {row['fetched']}."
+    return result("NAAC grade", "pass" if active else "unknown", detail, row["source"], row["url"])
+
+
+def check(code, programme, year, *, ambiguous=False):
     course = canonical(programme)
     period = f"{year}–{str(year+1)[-2:]}"
     missing = "Select a programme and admission year." if not course else f"No matching record in this sample for {course}, {period}."
@@ -47,12 +82,9 @@ def check(code, programme, year):
     if code == "C-1306" and course in approved and year == 2026:
         approval = result("AICTE approval","pass",f"{course} · {period} · EoA 1-46210723587.","AICTE approval record",QR)
         affiliation = result("Affiliation","pass",f"VTU temporary affiliation · {course} · {period}.","VTU order · college copy",VTU)
-    grade = result("NAAC grade","unknown","No current grade confirmed in the sample.","NAAC","https://naac.gov.in/")
+    grade = check_naac(code, ambiguous=ambiguous)
     nba = result("NBA programme","unknown",missing,"NBA","https://www.nbaind.org/")
     if code == "C-1402":
-        valid = date(2021,12,28) <= date.today() < date(2026,12,28)
-        grade = result("NAAC grade","pass" if valid else "unknown","A+ · 3.44 CGPA · five years from 28 Dec 2021. Check renewal after expiry.",
-                       "NAAC certificate · college copy",MITE+"#page=11")
         if course in nba_periods:
             start,end = nba_periods[course]
             covered = start <= year <= end

@@ -37,7 +37,8 @@ def assess(data, info):
         raise HTTPException(422,"Enter a valid website.")
     host = hostname(data.website) or info["website"]
     code = identity["evidence"].split(" · ")[0] if identity["status"]=="pass" else ""
-    approval, grade, nba, rank, affiliation = programmes.check(code,data.programme,data.year)
+    ambiguous = bool(not code and info.get("suggestions"))
+    approval, grade, nba, rank, affiliation = programmes.check(code,data.programme,data.year,ambiguous=ambiguous)
     registry = warning if warning["status"]=="fail" else recognized
     registry = dict(registry,title="UGC recognition and warnings",sources=[recognized,warning])
     if warning["status"]!="fail":
