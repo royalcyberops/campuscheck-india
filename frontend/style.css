@@ -8,6 +8,8 @@ nav,footer,.row{justify-content:space-between}
 nav{padding:22px 0}
 nav strong{font-size:21px;letter-spacing:-.8px;line-height:1.2}
 nav div,.row,footer,.examples{flex-wrap:wrap}
+.language-switch{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:12px}
+.language-switch select{max-width:112px;padding:7px 8px;border:1px solid var(--line);border-radius:9px;background:white;color:var(--ink);font:inherit}
 .logo{display:grid;place-items:center;width:34px;height:39px;flex:none;background:linear-gradient(140deg,#748bff,#2538c9 60%,#141b66);color:#fff1bb;clip-path:polygon(50% 0,100% 15%,95% 68%,80% 85%,50% 100%,20% 85%,5% 68%,0 15%)}
 input,button,textarea{font:inherit;color:inherit;min-width:0}
 button,a{color:var(--blue);font-size:14px;font-weight:600;text-underline-offset:4px;transition:transform .2s,box-shadow .2s,background-color .2s}
